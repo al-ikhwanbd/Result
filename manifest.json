@@ -1,13 +1,24 @@
 {
-  "name": "আল-ইখওয়ান হিসাব",
-  "short_name": "আল-ইখওয়ান হিসাব",
-  "start_url": "./?source=homescreen",
+  "name": "দারুন নাজাত আইডিয়াল মাদরাসা — ফলাফল",
+  "short_name": "দারুন নাজাত ফলাফল",
+  "description": "দারুন নাজাত আইডিয়াল মাদরাসার পরীক্ষার ফলাফল দেখুন",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#087f4e",
   "theme_color": "#087f4e",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+    {
+      "src": "logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
